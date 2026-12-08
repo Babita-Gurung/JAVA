@@ -1,7 +1,7 @@
 package EasyProblems;
 
 public class LargestContainer {
-    public int largestContainer(int[] height){
+    public static int largestContainer(int[] height){
         int max_water;
         int left = 0;
         int right = height.length-1;

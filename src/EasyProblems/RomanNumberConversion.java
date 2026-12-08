@@ -1,7 +1,7 @@
 package EasyProblems;
 
 class RomanNumberConversion {
-    public int romanToInt(String s) {
+    public static int romanToInt(String s) {
         int current = 0, previous = 0, total = 0;
 
         //converting the string to uppercase to avoid case exceptions and removing any leading and trailing spaces if there is any
@@ -22,7 +22,7 @@ class RomanNumberConversion {
 
     //this is a helper method to identify corresponding number of roman number
     //this support consistency throughout the code and makes method more manageable
-    public int getValue(char c){
+    public static int getValue(char c){
         //converting c in case it is in lowercase to avoid case exceptions
         switch(c){
             case 'I':

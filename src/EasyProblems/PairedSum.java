@@ -1,7 +1,7 @@
 package EasyProblems;
 
 public class PairedSum {
-    public int[] pairedSum(int[] nums, int target) {
+    public static int[] pairedSum(int[] nums, int target) {
         int left = 0, right = nums.length - 1, sum;
 
         for (int i = 0; i < nums.length; i++) {

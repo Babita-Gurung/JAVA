@@ -1,7 +1,7 @@
 package EasyProblems;
 
 class TwoSums {
-    public int[] twoSum(int[] nums, int target) {
+    public static int[] twoSum(int[] nums, int target) {
         int index1=0, index2=0, addTwoNums=0;
         for(int i=0; i<=nums.length-2;i++){
 
